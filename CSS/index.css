@@ -1,0 +1,12 @@
+.hus{
+    background-color: #302c42;
+    margin-left: 20px;
+    margin-right: 20px;
+}
+
+.mood{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+}
